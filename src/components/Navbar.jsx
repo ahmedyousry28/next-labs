@@ -12,7 +12,9 @@ const Navbar = () => {
       <div className="flex-none">
         <ul className="menu menu-horizontal px-1">
           <li>
-            <Link href="/categories">All Categories</Link>
+            <Link href="/posts" className="text-lg">
+              All Posts
+            </Link>
           </li>
         </ul>
       </div>
